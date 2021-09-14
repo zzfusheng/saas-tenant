@@ -5,8 +5,7 @@ import com.michael.saas.tenant.config.TenantDataSourceProvider;
 import com.michael.saas.tenant.domain.Tenant;
 import com.michael.saas.tenant.service.TenantService;
 import com.michael.saas.tenant.util.DBUtils;
-import com.michael.saas.tenant.util.SpObserver;
-import org.apache.log4j.Logger;
+
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Component;
 
@@ -14,7 +13,7 @@ import java.util.concurrent.CountDownLatch;
 
 @Component
 public class Receiver {
-    private static final Logger logger = Logger.getLogger(Receiver.class);
+
 
     private CountDownLatch latch;
 
